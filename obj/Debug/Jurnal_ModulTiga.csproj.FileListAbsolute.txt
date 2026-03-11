@@ -1,0 +1,10 @@
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\bin\Debug\Jurnal_ModulTiga.exe.config
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\bin\Debug\Jurnal_ModulTiga.exe
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\bin\Debug\Jurnal_ModulTiga.pdb
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\obj\Debug\Jurnal_ModulTiga.csproj.AssemblyReference.cache
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\obj\Debug\Jurnal_ModulTiga.Form1.resources
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\obj\Debug\Jurnal_ModulTiga.Properties.Resources.resources
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\obj\Debug\Jurnal_ModulTiga.csproj.GenerateResource.cache
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\obj\Debug\Jurnal_ModulTiga.csproj.CoreCompileInputs.cache
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\obj\Debug\Jurnal_ModulTiga.exe
+C:\Users\Khalil\source\repos\Jurnal_ModulTiga\Jurnal_ModulTiga\obj\Debug\Jurnal_ModulTiga.pdb
